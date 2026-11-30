@@ -6,7 +6,10 @@
       "Edit",
       "mcp__Zoho_Books__list_invoices",
       "mcp__Zoho_Books__list_customer_payments",
-      "mcp__Zoho_Books__list_contacts"
+      "mcp__Zoho_Books__list_contacts",
+      "mcp__Zoho_Books-5725231f__list_invoices",
+      "mcp__Zoho_Books-5725231f__list_customer_payments",
+      "mcp__Zoho_Books-5725231f__list_contacts"
     ]
   }
 }
